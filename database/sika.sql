@@ -53,7 +53,7 @@ CREATE TABLE `mahasiswa` (
 --
 -- Dumping data for table `mahasiswa`
 --
-
+INSERT INTO `mahasiswa` (`nim`, `nama`, `email`, `angkatan`, `id_prodi`, `created_at`) VALUES
 ('DEMO0001', 'Nana', 'nana@example.com', '2025', 1, '2026-12-25 13:30:21'),
 ('DEMO0002', 'Nunu', 'nunu@example.com', '2025', 1, '2026-12-25 14:23:27'),
 ('DEMO0003', 'Neno', 'neno@example.com', '2025', 2, '2026-12-25 14:24:15'),
