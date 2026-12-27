@@ -1,0 +1,101 @@
+* { box-sizing: border-box; }
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #fdf2fa;
+    color: #333;
+    max-width: 950px;
+    margin: 32px auto;
+    padding: 0 20px;
+}
+
+h1 { color: #b0177a; }
+a { color: #b0177a; }
+
+/* Tabel */
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { border: 1px solid #efc3e2; padding: 10px 12px; text-align: left; }
+th { background: #c91f94; color: #fff; }
+tr:hover td { background: #fff5fc; }
+
+/* Form tambah dan edit */
+form {
+    max-width: 420px;
+    background: #fff;
+    padding: 24px;
+    border: 1px solid #efc3e2;
+    border-radius: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid #d9a9cb;
+    border-radius: 6px;
+    font: inherit;
+}
+
+input:focus, select:focus { outline: 2px solid #e879c4; }
+
+button {
+    background: #c91f94;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 18px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+button:hover { background: #a31777; }
+
+/* Tombol Hapus di dalam tabel */
+td form {
+    display: inline;
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+td button {
+    background: #c62828;
+    padding: 4px 12px;
+    margin-left: 8px;
+}
+
+td button:hover { background: #9b1c1c; }
+/* Halaman tambah dan edit di tengah */
+body:has(select) { max-width: 460px; }
+body:has(select) h1 { text-align: center; }
+form { margin: 0 auto; }
+
+/* Tombol Tambah, Edit, dan Batal */
+a[href="tambah.php"],
+td a,
+form a {
+    display: inline-block;
+    background: #c91f94;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    padding: 9px 18px;
+}
+
+a[href="tambah.php"]:hover,
+td a:hover,
+form a:hover { background: #a31777; }
+
+/* Edit dibuat seukuran tombol Hapus */
+td a,
+td button {
+    font-size: 13px;
+    line-height: 1.4;
+    padding: 4px 14px;
+    vertical-align: middle;
+}
+
+/* Simpan dan Batal dibuat sama besar */
+form > button, form a {
+    font-size: 14px;
+    line-height: 1.4;
+}
